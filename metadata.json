@@ -1,0 +1,6 @@
+{
+  "name": "رادار طلبات المنازل",
+  "description": "المنصة الملكية الذكية لرصد وعرض طلبات وعروض بيع وشراء المنازل بإشراف الأستاذ عطية الهلباوي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
